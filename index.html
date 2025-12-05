@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AMC Partner Portal | Premium Interface</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">AURUM <span class="thin">FINANCE</span></div>
+        <div class="user-profile">
+            <span class="user-name">AMC Partner Login</span>
+            <div class="avatar-circle"></div>
+        </div>
+    </nav>
+
+    <main class="container">
+        
+        <section class="hero-text">
+            <h4>Monthly Data Submission</h4>
+            <h1>Precision in <br> <span class="gold-text">Performance.</span></h1>
+            <p>Welcome to the secure partner gateway. Please submit your monthly factsheets and attribution data below for processing.</p>
+        </section>
+
+        <section class="upload-module">
+            <div class="glass-panel">
+                <div class="panel-header">
+                    <h3><i class="fa-solid fa-cloud-arrow-up"></i> Upload Factsheet</h3>
+                    <span class="status-dot"></span>
+                </div>
+
+                <form class="upload-form">
+                    <div class="form-group">
+                        <label for="strategy">Select Strategy / Fund</label>
+                        <div class="custom-select-wrapper">
+                            <select id="strategy" name="strategy">
+                                <option value="" disabled selected>Choose Fund...</option>
+                                <option value="equity-opp">India Equity Opportunities AIF</option>
+                                <option value="emerging-star">Emerging Stars PMS</option>
+                                <option value="debt-plus">Corporate Debt Plus</option>
+                            </select>
+                            <i class="fa-solid fa-chevron-down select-icon"></i>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="period">Reporting Period</label>
+                        <input type="month" id="period" name="period" class="date-input">
+                    </div>
+
+                    <div class="drop-zone">
+                        <input type="file" id="file-upload" class="file-input" accept=".pdf,.xlsx,.csv">
+                        <div class="drop-content">
+                            <i class="fa-thin fa-file-arrow-up drop-icon"></i>
+                            <p class="drop-title">Drag & Drop or Click to Browse</p>
+                            <p class="drop-subtitle">Supports PDF, XLSX, CSV (Max 25MB)</p>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        Submit Data <i class="fa-solid fa-arrow-right-long"></i>
+                    </button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <div class="ambient-glow"></div>
+
+</body>
+</html>

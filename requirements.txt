@@ -1,0 +1,7 @@
+streamlit
+thefuzz
+python-levenshtein
+pandas
+regex
+pdfplumber
+google-generativeai
